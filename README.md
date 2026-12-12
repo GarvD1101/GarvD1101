@@ -1,6 +1,6 @@
 # Hi, I'm Garv Danwani
 
-**AI Systems Engineer** and founding engineer at BwellHealth (Project No. 21), a government-incubated healthtech startup in New Delhi.
+**AI Researcher** at BWell HealthTech (Project No. 21), a government-incubated healthtech startup in New Delhi. I joined in early 2026 and moved from freelance rPPG work, to AI & ML Engineer Intern (Mar to May 2026), to AI Researcher (since Jun 2026).
 
 I build real-time production AI. I am now moving toward technical AI safety, with a focus on how far we can trust LLM judges and agents in sensitive, real-world settings.
 
@@ -12,7 +12,7 @@ I build real-time production AI. I am now moving toward technical AI safety, wit
 
 ## Research and evaluation
 
-- **AI-as-Judge reliability** (in progress): testing an LLM judge on consistency, accuracy and robustness using a 213-answer labelled set with four flaw types.
+- **[AI-as-Judge reliability](https://github.com/GarvD1101/AI-Judge-Eval)** (in progress): testing an LLM judge on consistency, accuracy and robustness using a 213-answer labelled set with four flaw types.
 - **[pronunciation-eval](https://github.com/GarvD1101/pronunciation-eval):** grapheme-to-phoneme, phoneme error rate implemented from scratch, and a documented circular-evaluation failure.
 - **AspireNextGen:** explainable career and skill recommender, published in IRE Journals, Vol. 9 Issue 6, Dec 2025 ([DOI](https://doi.org/10.64388/IREV9I6-1713212)).
 
